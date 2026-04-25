@@ -5,7 +5,7 @@
  */
 
 const STORAGE_KEY = "resume_intel_backend_url";
-const DEFAULT_URL = "http://localhost:8000";
+const DEFAULT_URL = "http://localhost:8001";
 
 export function getBackendUrl(): string {
   if (typeof window === "undefined") return DEFAULT_URL;
